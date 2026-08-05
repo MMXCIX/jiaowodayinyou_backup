@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 0723a0d37eb7d25459784ad8490d6c92
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - beat: {fileID: 2631315719117064418, guid: f615a8dbed905334a83de6d3ce5b7d0f, type: 3}
+  - criticalBeat: {fileID: 4454081778692151540, guid: 249e8569a83d22842b7664a17ed36491, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

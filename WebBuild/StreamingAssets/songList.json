@@ -1,0 +1,14 @@
+{
+    "volume": 100,
+    "noteSpeed": 30.0,
+    "offset": 0.0,
+    "songs": [
+        {
+            "ID": 0,
+            "name": "Night of Knights (Orchestral ver.)",
+            "artist": "COOL&CREATE rearranged by B10",
+            "LV": 19,
+            "highScore": 0.0
+        }
+    ]
+}
